@@ -1,6 +1,6 @@
 Welcome to the PortalBuilderCreate wiki!
 
-Here is an example json file where 2 custom portals are defined. The first one links the overworld with the nether. The second one links the nether with the end.
+Here is an example portalbuildercreate-common.json file where 2 custom portals are defined. The first one links the overworld with the nether. The second one links the nether with the end.
 ```json
 /*
  * Configuration file for portalbuildercreate
